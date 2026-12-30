@@ -1,13 +1,15 @@
 # Aix
 
-**Aix** is an internal mobile testing platform designed for exploratory security testing and vulnerability tracking. Built with Expo and React Native, it provides a comprehensive solution for security teams to manage test jobs, track metrics, review vulnerability reports, and engage with gamification features.
+**Aix** brings test-job management, metrics, report review and progress tracking into an Expo/React Native workspace. The mobile application is organized as a navigable prototype with TypeScript state, persistent appearance preferences and a documented test surface.
+
+The repository also retains a separate VQE pharmacy research component. Its [README](VQE_PHARMACY_README.md) and [architecture](VQE_PHARMACY_ARCHITECTURE.md) describe that work independently of the mobile app.
 
 ## 🎯 Overview
 
-Aix is a complete mobile application scaffold that demonstrates best practices for building production-ready React Native applications. It serves as an internal tool for security testing workflows and includes:
+The mobile application is intended for internal test-management workflows. Its existing interface includes:
 
 - **Authentication System** - Token-based authentication with secure storage
-- **Metrics Dashboard** - Real-time tracking of jobs, scores, and success ratios
+- **Metrics Dashboard** - Job, score and success-ratio views using the current data scaffold
 - **Vulnerability Reports** - Comprehensive reporting system with severity classification
 - **Gamification** - XP system, level progression, and achievement badges
 - **Theme Support** - Light and dark mode with persistent user preferences
@@ -38,6 +40,8 @@ npm start
 ```
 
 ### Running Tests
+
+From the repository root:
 
 ```bash
 cd mobile
@@ -109,15 +113,12 @@ Comprehensive documentation is available in the `/mobile` directory:
 
 ## 🧪 Testing
 
-The project includes comprehensive test coverage:
-
-- **17 passing tests** across authentication and gamification features
-- **100% test pass rate** for core business logic
-- TypeScript strict mode enabled for type safety
+The existing project documentation records 17 passing authentication and gamification tests. The mobile manifest also exposes a TypeScript check. At the reviewed revision, the GitHub aggregate check was successful; that is not a new device or integration test. Use the package scripts to verify the current checkout:
 
 ```bash
 cd mobile
 npm test
+npm run typecheck
 ```
 
 ## 🛠️ Technology Stack
@@ -136,20 +137,18 @@ This application is designed for **internal use only** and includes:
 
 - Secure token storage with encryption
 - Input validation for authentication
-- No hardcoded secrets or credentials
+- Application credential storage is described in the mobile documentation
 - Security policy documentation (see [SECURITY.md](SECURITY.md) — currently a template, project-specific policy forthcoming)
 
 For vulnerability reporting, please refer to our [Security Policy](SECURITY.md) (note: this file is currently a placeholder and will be updated).
 
 ## 🎯 Current Status
 
-✅ **Complete and Ready for Internal Testing**
+**Mobile application scaffold available for internal development and evaluation.**
 
-- All core features implemented
-- Comprehensive test coverage
-- Full TypeScript support
-- Production-ready architecture
-- Extensive documentation
+- Screen navigation, test-job and report workflows, gamification and themes are documented.
+- The mobile manifest defines start, test and typecheck commands.
+- The API integration remains mock-backed; live backend and distribution validation are the next implementation milestones.
 
 ## 🔄 Future Enhancements
 
